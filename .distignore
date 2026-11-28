@@ -1,0 +1,8 @@
+.distignore
+.git
+.github
+.gitignore
+.misc
+.wordpress-org
+README.md
+CHANGELOG.md

@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sticky & Floating Event Banners 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Starts in:"
+msgstr "Начинается через:"
+
+msgid "Started / Over"
+msgstr "Началось / Завершено"
+
+msgid "View event"
+msgstr "Смотреть мероприятие"
+
+msgid "Close banner"
+msgstr "Закрыть баннер"
+
+msgid "Previous event"
+msgstr "Предыдущее мероприятие"
+
+msgid "Next event"
+msgstr "Следующее мероприятие"
+
+msgid "Find out more"
+msgstr "Узнать больше"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Date: %s"
+msgstr "Дата: %s"
+
+msgid "Time: %s"
+msgstr "Время: %s"
+
+msgid "from %s"
+msgstr "с %s"
+
+msgid "Event date: %s"
+msgstr "Дата мероприятия: %s"
+
+msgid "Event start time: %s"
+msgstr "Время начала: %s"
+
+msgid "Cover image for event: %s"
+msgstr "Обложка мероприятия: %s"
+
+msgid "Expand to read all details of: %s"
+msgstr "Развернуть, чтобы прочитать: %s"
+
+msgid "Bookings Open"
+msgstr "Бронирование открыто"
+
+msgid "Choose your event and book your seat"
+msgstr "Выберите мероприятие и забронируйте место"
+
+msgid "<strong>Sticky & Floating Event Banners for Eventin</strong> requires the <em>Eventin</em> plugin to work correctly. Please activate Eventin to use the banner."
+msgstr "<strong>Sticky & Floating Event Banners for Eventin</strong> требует плагин <em>Eventin</em> для правильной работы. Пожалуйста, активируйте Eventin для использования баннера."
+
+msgid "Sticky & Floating Event Banners for Eventin"
+msgstr "Плавающие баннеры мероприятий для Eventin"
+
+msgid "Event Banner Configuration"
+msgstr "Конфигурация баннера мероприятия"
+
+msgid "Manage and configure the sticky and floating event banner experience for your users."
+msgstr "Управляйте и настраивайте плавающий баннер мероприятий для ваших пользователей."
+
+msgid "Made any changes?"
+msgstr "Внесли изменения?"
+
+msgid "Remember to save to apply them to the site."
+msgstr "Не забудьте сохранить, чтобы применить их к сайту."
+
+msgid "Save Configuration"
+msgstr "Сохранить конфигурацию"
+
+msgid "Banner Status"
+msgstr "Статус баннера"
+
+msgid "Display Frequency"
+msgstr "Частота показа"
+
+msgid "Maximum Events"
+msgstr "Максимум мероприятий"
+
+msgid "Exclude URLs"
+msgstr "Исключить URL"
+
+msgid "Interactivity"
+msgstr "Интерактивность"
+
+msgid "Dynamic Countdown"
+msgstr "Динамический обратный отсчет"
+
+msgid "Event Categories"
+msgstr "Категории мероприятий"
+
+msgid "Event Tags"
+msgstr "Теги мероприятий"
+
+msgid "Exclude Events"
+msgstr "Исключить мероприятия"
+
+msgid "UI & Layout Tweaks"
+msgstr "Настройки интерфейса"
+
+msgid "Template Assignment (Pages)"
+msgstr "Назначение шаблонов (Страницы)"
+
+msgid "Banner active"
+msgstr "Баннер активен"
+
+msgid "Banner disabled"
+msgstr "Баннер отключен"
+
+msgid "Use the switch to globally enable or disable the banner across your entire website."
+msgstr "Используйте переключатель, чтобы включить или отключить баннер на всем сайте."
+
+msgid "Always visible"
+msgstr "Всегда видим"
+
+msgid "Per session"
+msgstr "За сессию"
+
+msgid "Every hour"
+msgstr "Каждый час"
+
+msgid "On Exit Intent"
+msgstr "Намерение Ухода"
+
+msgid "Adjust the behavior after a user clicks the X to close the banner, or choose to trigger it exactly when they try to leave the site (Exit Intent)."
+msgstr "Настройте поведение после того, как пользователь закроет баннер, или выберите срабатывание при попытке покинуть сайт (Exit Intent)."
+
+msgid "Set the maximum number of upcoming events to display in the slider (choose between 1 and 12)."
+msgstr "Установите максимальное количество мероприятий для отображения в слайдере (от 1 до 12)."
+
+msgid "E.g. /checkout"
+msgstr "Напр. /checkout"
+
+msgid "Add URL"
+msgstr "Добавить URL"
+
+msgid "Hide the banner completely on specific URL paths. Type the path and press Enter or click Add."
+msgstr "Полностью скройте баннер на определенных путях URL. Введите путь и нажмите Enter."
+
+msgid "Rotation Delay"
+msgstr "Задержка ротации"
+
+msgid "Display time for each event in the slider. Set to 0 to completely disable automatic rotation (users can still use arrows or swipe gestures)."
+msgstr "Время отображения каждого мероприятия. Установите 0 для полного отключения автоматической ротации."
+
+msgid "Appearance Delay"
+msgstr "Задержка появления"
+
+msgid "Time delay before the banner initially appears on the screen (set to 0 for instant appearance)."
+msgstr "Задержка времени перед начальным появлением баннера на экране (0 для мгновенного)."
+
+msgid "Scroll Trigger"
+msgstr "Триггер прокрутки"
+
+msgid "Show the banner only after the user scrolls down a specific percentage of the page (set to 0 to disable scroll trigger)."
+msgstr "Показывать баннер только после того, как пользователь прокрутит определенный процент страницы (0 для отключения)."
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "All Events"
+msgstr "Все мероприятия"
+
+msgid "First N Events"
+msgstr "Первые N мероприятий"
+
+msgid "Number of events (N):"
+msgstr "Количество (N):"
+
+msgid "The live countdown will only be visible on the first N upcoming events in the rotation."
+msgstr "Живой обратный отсчет будет виден только на первых N предстоящих мероприятиях."
+
+msgid "Display a dynamic, live countdown to increase booking urgency and conversions."
+msgstr "Отображать динамический обратный отсчет для увеличения срочности бронирования."
+
+msgid "No Eventin categories available."
+msgstr "Нет доступных категорий Eventin."
+
+msgid "Include events without categories"
+msgstr "Включить мероприятия без категорий"
+
+msgid "Click categories to deselect and exclude them from being shown in the banner."
+msgstr "Нажмите на категории, чтобы отменить их выбор и исключить из показа в баннере."
+
+msgid "No Eventin tags available."
+msgstr "Нет доступных тегов Eventin."
+
+msgid "Include events without tags"
+msgstr "Включить мероприятия без тегов"
+
+msgid "Click tags to deselect and exclude them from being shown in the banner."
+msgstr "Нажмите на теги, чтобы отменить их выбор и исключить из показа в баннере."
+
+msgid "No future events found matching current filters."
+msgstr "Будущих мероприятий не найдено."
+
+msgid "Select specific individual events to hide them manually from the banner rotation."
+msgstr "Выберите конкретные мероприятия, чтобы скрыть их вручную из ротации."
+
+msgid "Badge Text"
+msgstr "Текст бейджа"
+
+msgid "Text appearing in the small pulsing top pill (e.g., \"Bookings open!\")."
+msgstr "Текст, появляющийся в маленькой пульсирующей метке вверху."
+
+msgid "Label Text"
+msgstr "Текст метки"
+
+msgid "Main headline text appearing above the events slider (e.g., \"Choose your event and book your seat\")."
+msgstr "Главный заголовок, появляющийся над слайдером мероприятий."
+
+msgid "Primary Color"
+msgstr "Основной цвет"
+
+msgid "Main brand color used for buttons, icons, and backgrounds."
+msgstr "Основной цвет бренда для кнопок, иконок и фонов."
+
+msgid "Secondary Color"
+msgstr "Вторичный цвет"
+
+msgid "Secondary color used to blend the gradient background."
+msgstr "Вторичный цвет, используемый для смешивания градиентного фона."
+
+msgid "Enable Gradient Background"
+msgstr "Включить градиентный фон"
+
+msgid "Apply a modern gradient mixing Primary and Secondary colors to the banner header."
+msgstr "Применить современный градиент, смешивающий Основной и Вторичный цвета к заголовку."
+
+msgid "Template 1 (Lightbox) Settings"
+msgstr "Настройки Шаблона 1 (Lightbox)"
+
+msgid "Hide Cover Images"
+msgstr "Скрыть обложки"
+
+msgid "Do not load or display featured images to save space."
+msgstr "Не загружать и не отображать миниатюры для экономии места."
+
+msgid "Disable on Mobile (< 768px)"
+msgstr "Отключить на мобильных"
+
+msgid "Hide the Lightbox completely on mobile devices."
+msgstr "Полностью скрыть Lightbox на мобильных устройствах."
+
+msgid "Show Navigation Arrows"
+msgstr "Показывать стрелки навигации"
+
+msgid "Display left and right arrow buttons to manually slide between events."
+msgstr "Отображать кнопки со стрелками для ручного перелистывания мероприятий."
+
+msgid "Template 2 (Bottom Banner) Settings"
+msgstr "Настройки Шаблона 2"
+
+msgid "Banner Position"
+msgstr "Позиция баннера"
+
+msgid "Bottom"
+msgstr "Внизу"
+
+msgid "Top"
+msgstr "Вверху"
+
+msgid "Anchor the sticky banner to the bottom or top of the viewport."
+msgstr "Закрепите плавающий баннер внизу или вверху экрана."
+
+msgid "Hide the sticky banner completely on mobile devices."
+msgstr "Полностью скрыть плавающий баннер на мобильных."
+
+msgid "Template 1 (Lightbox Modal)"
+msgstr "Шаблон 1 (Модальный Lightbox)"
+
+msgid "Select All"
+msgstr "Выбрать все"
+
+msgid "Deselect All"
+msgstr "Снять выделение"
+
+msgid "No pages found."
+msgstr "Страницы не найдены."
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "Template 2 (Sticky Bottom/Top Banner)"
+msgstr "Шаблон 2 (Плавающий баннер Вниз/Вверх)"
+
+msgid "A specific page can only be assigned to one template. Assigning a page to one layout will automatically remove it from the other."
+msgstr "Конкретная страница может быть назначена только одному шаблону."
+
+msgid "Event Banner Settings (Sticky Banner)"
+msgstr "Настройки баннера"
+
+msgid "Custom Text:"
+msgstr "Пользовательский текст:"
+
+msgid "Used on the Homepage, splitting the first line from the rest of the dropdown."
+msgstr "Используется на Главной."
+
+msgid "Custom Button Text:"
+msgstr "Текст кнопки:"
+
+msgid "E.g. View event"
+msgstr "Напр. Посмотреть"
+
+msgid "Custom Button Link:"
+msgstr "Ссылка кнопки:"
+
+msgid "Date Format"
+msgstr "Формат даты"
+
+msgid "Inherit from WordPress Settings"
+msgstr "Наследовать из настроек"
+
+msgid "Choose how the event date should be displayed."
+msgstr "Выберите формат даты."
+
+msgid "Hide Event Time"
+msgstr "Скрыть время мероприятия"
+
+msgid "Do not display the start time of the event."
+msgstr "Не отображать время начала мероприятия."
+

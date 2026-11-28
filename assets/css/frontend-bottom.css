@@ -1,0 +1,383 @@
+#sfeb-event-banner {
+  position: fixed;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  pointer-events: none;
+  bottom: 0;
+  top: auto;
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+#sfeb-event-banner.sfeb-hidden {
+  opacity: 0;
+  transform: translateY(100%);
+}
+
+#sfeb-event-banner.sfeb-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#sfeb-event-banner .sfeb-container {
+  margin: 0 auto 6px;
+  max-width: 1140px;
+  background: var(--sfeb-bg-bottom, var(--sfeb-primary));
+  color: #fff;
+  border-radius: 14px;
+  padding: 8px 18px 10px;
+  box-shadow: 0 -4px 14px rgba(0, 0, 0, .22);
+  pointer-events: auto;
+  position: relative;
+  font-family: system-ui, sans-serif
+}
+
+.sfeb-header {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  line-height: 1;
+  padding-right: 32px;
+}
+
+.sfeb-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .11em;
+  opacity: .92;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1
+}
+
+.sfeb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .28);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  line-height: 1
+}
+
+.sfeb-badge-text {
+  line-height: 1;
+  display: inline-block
+}
+
+.sfeb-pulse-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff;
+  position: relative;
+  display: inline-block
+}
+
+.sfeb-pulse-dot:after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .6);
+  animation: sfeb-pulse-anim 2s cubic-bezier(.4, 0, .6, 1) infinite
+}
+
+@keyframes sfeb-pulse-anim {
+  0% {
+    transform: scale(.5);
+    opacity: 1
+  }
+
+  100% {
+    transform: scale(2.3);
+    opacity: 0
+  }
+}
+
+.sfeb-close {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  border: none;
+  background: rgba(0, 0, 0, .15);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 2px 7px 5px 7px;
+  border-radius: 999px;
+  line-height: 1
+}
+
+.sfeb-close:hover {
+  background: rgba(0, 0, 0, .25)
+}
+
+.sfeb-inner {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 16px;
+  padding: 0 40px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.sfeb-inner::-webkit-scrollbar {
+  display: none;
+}
+
+/* --- BASE CARD STYLES --- */
+.sfeb-event-card {
+  scroll-snap-align: start;
+  background: rgba(0, 0, 0, .1);
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sfeb-event-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  opacity: .95;
+  margin-bottom: 3px;
+  line-height: 1;
+}
+
+.sfeb-event-title {
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.3;
+  margin-bottom: 4px;
+  color: #fff;
+}
+
+.sfeb-event-title .sfeb-title-link {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.sfeb-event-title .sfeb-title-link:hover {
+  opacity: 0.8;
+}
+
+.sfeb-event-btn {
+  align-self: flex-start;
+  background: #fff;
+  color: var(--sfeb-primary);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
+  line-height: 1;
+  display: inline-block;
+}
+
+.sfeb-event-btn:hover {
+  background: #e2f5eb;
+  color: var(--sfeb-primary);
+}
+
+.sfeb-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, .35);
+  width: 20px;
+  height: 24px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  transition: all .2s ease;
+}
+
+.sfeb-nav-prev {
+  left: 4px;
+}
+
+.sfeb-nav-next {
+  right: 4px;
+}
+
+.sfeb-nav span {
+  display: block;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  line-height: 1;
+}
+
+.sfeb-nav:hover {
+  color: rgba(255, 255, 255, .8);
+  transform: translateY(-50%) scale(1.05);
+}
+
+/* =========================================
+   DYNAMIC LAYOUT BASED ON NUMBER OF EVENTS
+   ========================================= */
+
+/* --- ONE EVENT --- */
+#sfeb-event-banner.sfeb-count-1 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.sfeb-count-1 .sfeb-container {
+  width: 100%;
+  max-width: 520px !important;
+  margin: 0 auto 12px;
+}
+
+.sfeb-count-1 .sfeb-inner {
+  padding: 0;
+  justify-content: center;
+}
+
+.sfeb-count-1 .sfeb-event-card {
+  flex: 0 0 100%;
+}
+
+.sfeb-count-1 .sfeb-nav {
+  display: none !important;
+}
+
+/* --- TWO EVENTS --- */
+.sfeb-count-2 .sfeb-inner {
+  padding: 0 16px;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.sfeb-count-2 .sfeb-event-card {
+  flex: 0 0 calc((100% - 16px) / 2);
+  min-height: auto;
+  padding: 8px 12px;
+}
+
+.sfeb-count-2 .sfeb-nav {
+  display: none !important;
+}
+
+/* --- THREE OR MORE EVENTS --- */
+.sfeb-count-multi .sfeb-event-card {
+  flex: 0 0 calc((100% - 16px) / 2);
+  /* 2 columns standard for tablets/medium screens */
+  min-height: 76px;
+}
+
+/* --- SFEB TOP POSITIONING --- */
+#sfeb-event-banner.sfeb-top {
+  bottom: auto;
+  top: 0;
+}
+
+#sfeb-event-banner.sfeb-top.sfeb-hidden {
+  transform: translateY(-100%);
+}
+
+/* --- COUNTDOWN WIDGET --- */
+.sfeb-countdown-wrap {
+  font-size: 11px;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.sfeb-countdown-wrap strong {
+  font-weight: 800;
+  color: #ffeb3b;
+}
+
+@media(min-width: 992px) {
+  .sfeb-count-multi .sfeb-event-card {
+    flex: 0 0 calc((100% - 32px) / 3);
+    /* 3 columns on large screens (lg+) */
+  }
+
+  .sfeb-count-3 .sfeb-nav {
+    display: none !important;
+    /* If there are exactly 3 on desktop, they fit perfectly. Hide the arrows. */
+  }
+
+  .sfeb-count-3 .sfeb-inner {
+    padding: 0 16px;
+    overflow: hidden;
+  }
+}
+
+@media(max-width: 768px) {
+  .sfeb-count-multi .sfeb-event-card {
+    flex: 0 0 85%;
+    /* Fluid horizontal scroll on mobile */
+  }
+
+  #sfeb-event-banner.sfeb-mobile-disabled {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   GLOBAL MEDIA QUERIES
+   ========================================= */
+@media(max-width:640px) {
+  #sfeb-event-banner .sfeb-container {
+    border-radius: 14px 14px 0 0;
+    margin-bottom: 0;
+    padding: 8px 12px 9px;
+  }
+
+  .sfeb-nav {
+    width: 16px;
+    height: 20px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, .45);
+  }
+
+  .sfeb-nav-prev {
+    left: 2px;
+  }
+
+  .sfeb-nav-next {
+    right: 2px;
+  }
+
+  .sfeb-count-1 .sfeb-container {
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+
+  .sfeb-count-1 .sfeb-event-card {
+    min-width: unset;
+    width: 100%;
+  }
+
+  #sfeb-event-banner.sfeb-top .sfeb-container {
+    border-radius: 0 0 14px 14px;
+  }
+}

@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sticky & Floating Event Banners 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Starts in:"
+msgstr "开始时间："
+
+msgid "Started / Over"
+msgstr "已开始 / 已结束"
+
+msgid "View event"
+msgstr "查看活动"
+
+msgid "Close banner"
+msgstr "关闭横幅"
+
+msgid "Previous event"
+msgstr "上一个活动"
+
+msgid "Next event"
+msgstr "下一个活动"
+
+msgid "Find out more"
+msgstr "了解更多"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Date: %s"
+msgstr "日期：%s"
+
+msgid "Time: %s"
+msgstr "时间：%s"
+
+msgid "from %s"
+msgstr "从 %s 开始"
+
+msgid "Event date: %s"
+msgstr "活动日期：%s"
+
+msgid "Event start time: %s"
+msgstr "活动开始时间：%s"
+
+msgid "Cover image for event: %s"
+msgstr "活动封面图片：%s"
+
+msgid "Expand to read all details of: %s"
+msgstr "展开以阅读活动详细信息：%s"
+
+msgid "Bookings Open"
+msgstr "开放预订"
+
+msgid "Choose your event and book your seat"
+msgstr "选择您的活动并预订座位"
+
+msgid "<strong>Sticky & Floating Event Banners for Eventin</strong> requires the <em>Eventin</em> plugin to work correctly. Please activate Eventin to use the banner."
+msgstr "<strong>Sticky & Floating Event Banners for Eventin</strong> 需要 <em>Eventin</em> 插件才能正常工作。请激活 Eventin 以使用横幅。"
+
+msgid "Sticky & Floating Event Banners for Eventin"
+msgstr "Eventin 活动横幅"
+
+msgid "Event Banner Configuration"
+msgstr "活动横幅配置"
+
+msgid "Manage and configure the sticky and floating event banner experience for your users."
+msgstr "管理和配置用户的活动横幅体验。"
+
+msgid "Made any changes?"
+msgstr "做了更改吗？"
+
+msgid "Remember to save to apply them to the site."
+msgstr "切记保存以将其应用到网站。"
+
+msgid "Save Configuration"
+msgstr "保存配置"
+
+msgid "Banner Status"
+msgstr "横幅状态"
+
+msgid "Display Frequency"
+msgstr "显示频率"
+
+msgid "Maximum Events"
+msgstr "最大活动数"
+
+msgid "Exclude URLs"
+msgstr "排除 URL"
+
+msgid "Interactivity"
+msgstr "交互性"
+
+msgid "Dynamic Countdown"
+msgstr "动态倒计时"
+
+msgid "Event Categories"
+msgstr "活动分类"
+
+msgid "Event Tags"
+msgstr "活动标签"
+
+msgid "Exclude Events"
+msgstr "排除活动"
+
+msgid "UI & Layout Tweaks"
+msgstr "界面和布局调整"
+
+msgid "Template Assignment (Pages)"
+msgstr "模板分配 (页面)"
+
+msgid "Banner active"
+msgstr "横幅已启用"
+
+msgid "Banner disabled"
+msgstr "横幅已禁用"
+
+msgid "Use the switch to globally enable or disable the banner across your entire website."
+msgstr "使用开关全局启用或禁用整个网站的横幅。"
+
+msgid "Always visible"
+msgstr "始终可见"
+
+msgid "Per session"
+msgstr "每会话"
+
+msgid "Every hour"
+msgstr "每小时"
+
+msgid "On Exit Intent"
+msgstr "退出意图时"
+
+msgid "Adjust the behavior after a user clicks the X to close the banner, or choose to trigger it exactly when they try to leave the site (Exit Intent)."
+msgstr "调整用户点击 X 关闭横幅后的行为，或选择在他们尝试离开网站时触发它（退出意图）。"
+
+msgid "Set the maximum number of upcoming events to display in the slider (choose between 1 and 12)."
+msgstr "设置在滑块中显示的最大即将到来的活动数量（选择 1 到 12）。"
+
+msgid "E.g. /checkout"
+msgstr "例如 /checkout"
+
+msgid "Add URL"
+msgstr "添加 URL"
+
+msgid "Hide the banner completely on specific URL paths. Type the path and press Enter or click Add."
+msgstr "在特定 URL 路径上完全隐藏横幅。键入路径并按 Enter 键。"
+
+msgid "Rotation Delay"
+msgstr "旋转延迟"
+
+msgid "Display time for each event in the slider. Set to 0 to completely disable automatic rotation (users can still use arrows or swipe gestures)."
+msgstr "滑块中每个活动的显示时间。设置为 0 以完全禁用自动旋转（用户仍可以使用箭头或滑动）。"
+
+msgid "Appearance Delay"
+msgstr "外观延迟"
+
+msgid "Time delay before the banner initially appears on the screen (set to 0 for instant appearance)."
+msgstr "横幅最初出现在屏幕上之前的时间延迟（设置为 0 即时出现）。"
+
+msgid "Scroll Trigger"
+msgstr "滚动触发器"
+
+msgid "Show the banner only after the user scrolls down a specific percentage of the page (set to 0 to disable scroll trigger)."
+msgstr "仅在用户向下滚动页面的特定百分比后显示横幅（设置为 0 禁用滚动触发器）。"
+
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "All Events"
+msgstr "所有活动"
+
+msgid "First N Events"
+msgstr "前 N 个活动"
+
+msgid "Number of events (N):"
+msgstr "活动数量 (N)："
+
+msgid "The live countdown will only be visible on the first N upcoming events in the rotation."
+msgstr "实时倒计时将仅在轮换中的前 N 个即将到来的活动中可见。"
+
+msgid "Display a dynamic, live countdown to increase booking urgency and conversions."
+msgstr "显示动态的实时倒计时，以提高预订紧迫性和转化率。"
+
+msgid "No Eventin categories available."
+msgstr "无 Eventin 分类可用。"
+
+msgid "Include events without categories"
+msgstr "包含无分类的活动"
+
+msgid "Click categories to deselect and exclude them from being shown in the banner."
+msgstr "单击类别以取消选择并将其从横幅显示中排除。"
+
+msgid "No Eventin tags available."
+msgstr "无 Eventin 标签可用。"
+
+msgid "Include events without tags"
+msgstr "包含无标签的活动"
+
+msgid "Click tags to deselect and exclude them from being shown in the banner."
+msgstr "单击标签以取消选择并将其从横幅显示中排除。"
+
+msgid "No future events found matching current filters."
+msgstr "未找到未来的活动。"
+
+msgid "Select specific individual events to hide them manually from the banner rotation."
+msgstr "选择特定的单个活动，将其从横幅轮换中手动隐藏。"
+
+msgid "Badge Text"
+msgstr "徽章文本"
+
+msgid "Text appearing in the small pulsing top pill (e.g., \"Bookings open!\")."
+msgstr "出现在顶部闪烁小药丸中的文本。"
+
+msgid "Label Text"
+msgstr "标签文本"
+
+msgid "Main headline text appearing above the events slider (e.g., \"Choose your event and book your seat\")."
+msgstr "出现在活动滑块上方的主要标题文本。"
+
+msgid "Primary Color"
+msgstr "主色"
+
+msgid "Main brand color used for buttons, icons, and backgrounds."
+msgstr "用于按钮、图标和背景的主要品牌颜色。"
+
+msgid "Secondary Color"
+msgstr "次色"
+
+msgid "Secondary color used to blend the gradient background."
+msgstr "用于混合渐变背景的次要颜色。"
+
+msgid "Enable Gradient Background"
+msgstr "启用渐变背景"
+
+msgid "Apply a modern gradient mixing Primary and Secondary colors to the banner header."
+msgstr "在横幅标题上应用混合主要颜色和次要颜色的现代渐变。"
+
+msgid "Template 1 (Lightbox) Settings"
+msgstr "模板 1 (Lightbox) 设置"
+
+msgid "Hide Cover Images"
+msgstr "隐藏封面图像"
+
+msgid "Do not load or display featured images to save space."
+msgstr "不加载或显示特色图像以节省空间。"
+
+msgid "Disable on Mobile (< 768px)"
+msgstr "在移动设备上禁用"
+
+msgid "Hide the Lightbox completely on mobile devices."
+msgstr "在移动设备上完全隐藏 Lightbox。"
+
+msgid "Show Navigation Arrows"
+msgstr "显示导航箭头"
+
+msgid "Display left and right arrow buttons to manually slide between events."
+msgstr "显示左右箭头按钮以在活动之间手动滑动。"
+
+msgid "Template 2 (Bottom Banner) Settings"
+msgstr "模板 2 (横幅) 设置"
+
+msgid "Banner Position"
+msgstr "横幅位置"
+
+msgid "Bottom"
+msgstr "底部"
+
+msgid "Top"
+msgstr "顶部"
+
+msgid "Anchor the sticky banner to the bottom or top of the viewport."
+msgstr "将粘性横幅锚定到视口的底部或顶部。"
+
+msgid "Hide the sticky banner completely on mobile devices."
+msgstr "在移动设备上完全隐藏粘性横幅。"
+
+msgid "Template 1 (Lightbox Modal)"
+msgstr "模板 1 (Lightbox 模态)"
+
+msgid "Select All"
+msgstr "全选"
+
+msgid "Deselect All"
+msgstr "取消全选"
+
+msgid "No pages found."
+msgstr "未找到页面。"
+
+msgid "Home"
+msgstr "首页"
+
+msgid "Template 2 (Sticky Bottom/Top Banner)"
+msgstr "模板 2 (底部/顶部粘性横幅)"
+
+msgid "A specific page can only be assigned to one template. Assigning a page to one layout will automatically remove it from the other."
+msgstr "一个特定的页面只能分配给一个模板。"
+
+msgid "Event Banner Settings (Sticky Banner)"
+msgstr "活动横幅设置"
+
+msgid "Custom Text:"
+msgstr "自定义文本："
+
+msgid "Used on the Homepage, splitting the first line from the rest of the dropdown."
+msgstr "在首页使用，将第一行与下拉菜单的其余部分分开。"
+
+msgid "Custom Button Text:"
+msgstr "自定义按钮文本："
+
+msgid "E.g. View event"
+msgstr "例如：查看活动"
+
+msgid "Custom Button Link:"
+msgstr "自定义按钮链接："
+
+msgid "Date Format"
+msgstr "日期格式"
+
+msgid "Inherit from WordPress Settings"
+msgstr "继承自 WordPress 设置"
+
+msgid "Choose how the event date should be displayed."
+msgstr "选择活动日期的显示方式。"
+
+msgid "Hide Event Time"
+msgstr "隐藏活动时间"
+
+msgid "Do not display the start time of the event."
+msgstr "不显示活动的开始时间。"
+

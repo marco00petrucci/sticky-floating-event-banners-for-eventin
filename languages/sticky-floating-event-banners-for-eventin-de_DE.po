@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sticky & Floating Event Banners 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Starts in:"
+msgstr "Beginnt in:"
+
+msgid "Started / Over"
+msgstr "Begonnen / Beendet"
+
+msgid "View event"
+msgstr "Event ansehen"
+
+msgid "Close banner"
+msgstr "Banner schließen"
+
+msgid "Previous event"
+msgstr "Vorheriges Event"
+
+msgid "Next event"
+msgstr "Nächstes Event"
+
+msgid "Find out more"
+msgstr "Mehr erfahren"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Date: %s"
+msgstr "Datum: %s"
+
+msgid "Time: %s"
+msgstr "Uhrzeit: %s"
+
+msgid "from %s"
+msgstr "ab %s"
+
+msgid "Event date: %s"
+msgstr "Event-Datum: %s"
+
+msgid "Event start time: %s"
+msgstr "Startzeit: %s"
+
+msgid "Cover image for event: %s"
+msgstr "Titelbild für Event: %s"
+
+msgid "Expand to read all details of: %s"
+msgstr "Erweitern, um Details zu lesen: %s"
+
+msgid "Bookings Open"
+msgstr "Buchungen Geöffnet"
+
+msgid "Choose your event and book your seat"
+msgstr "Wählen Sie Ihr Event und buchen Sie Ihren Platz"
+
+msgid "<strong>Sticky & Floating Event Banners for Eventin</strong> requires the <em>Eventin</em> plugin to work correctly. Please activate Eventin to use the banner."
+msgstr "<strong>Sticky & Floating Event Banners for Eventin</strong> erfordert das <em>Eventin</em>-Plugin, um korrekt zu funktionieren. Bitte aktivieren Sie Eventin, um das Banner zu nutzen."
+
+msgid "Sticky & Floating Event Banners for Eventin"
+msgstr "Sticky & Floating Event-Banner für Eventin"
+
+msgid "Event Banner Configuration"
+msgstr "Event-Banner-Konfiguration"
+
+msgid "Manage and configure the sticky and floating event banner experience for your users."
+msgstr "Verwalten und konfigurieren Sie das Banner-Erlebnis für Ihre Benutzer."
+
+msgid "Made any changes?"
+msgstr "Änderungen vorgenommen?"
+
+msgid "Remember to save to apply them to the site."
+msgstr "Vergessen Sie nicht zu speichern, um sie auf die Website anzuwenden."
+
+msgid "Save Configuration"
+msgstr "Konfiguration speichern"
+
+msgid "Banner Status"
+msgstr "Banner-Status"
+
+msgid "Display Frequency"
+msgstr "Anzeigehäufigkeit"
+
+msgid "Maximum Events"
+msgstr "Maximale Events"
+
+msgid "Exclude URLs"
+msgstr "URLs ausschließen"
+
+msgid "Interactivity"
+msgstr "Interaktivität"
+
+msgid "Dynamic Countdown"
+msgstr "Dynamischer Countdown"
+
+msgid "Event Categories"
+msgstr "Event-Kategorien"
+
+msgid "Event Tags"
+msgstr "Event-Schlagwörter"
+
+msgid "Exclude Events"
+msgstr "Events ausschließen"
+
+msgid "UI & Layout Tweaks"
+msgstr "UI & Layout-Anpassungen"
+
+msgid "Template Assignment (Pages)"
+msgstr "Vorlagenzuweisung (Seiten)"
+
+msgid "Banner active"
+msgstr "Banner aktiv"
+
+msgid "Banner disabled"
+msgstr "Banner deaktiviert"
+
+msgid "Use the switch to globally enable or disable the banner across your entire website."
+msgstr "Verwenden Sie den Schalter, um das Banner global zu aktivieren oder zu deaktivieren."
+
+msgid "Always visible"
+msgstr "Immer sichtbar"
+
+msgid "Per session"
+msgstr "Pro Sitzung"
+
+msgid "Every hour"
+msgstr "Jede Stunde"
+
+msgid "On Exit Intent"
+msgstr "Bei Exit-Intent"
+
+msgid "Adjust the behavior after a user clicks the X to close the banner, or choose to trigger it exactly when they try to leave the site (Exit Intent)."
+msgstr "Passen Sie das Verhalten an, nachdem ein Benutzer das Banner schließt, oder aktivieren Sie es bei Verlassen der Seite (Exit Intent)."
+
+msgid "Set the maximum number of upcoming events to display in the slider (choose between 1 and 12)."
+msgstr "Legen Sie die maximale Anzahl der im Slider anzuzeigenden Events fest (zwischen 1 und 12)."
+
+msgid "E.g. /checkout"
+msgstr "Z.B. /checkout"
+
+msgid "Add URL"
+msgstr "URL hinzufügen"
+
+msgid "Hide the banner completely on specific URL paths. Type the path and press Enter or click Add."
+msgstr "Blenden Sie das Banner auf bestimmten URL-Pfaden vollständig aus. Tippen Sie den Pfad ein und drücken Sie Enter."
+
+msgid "Rotation Delay"
+msgstr "Rotationsverzögerung"
+
+msgid "Display time for each event in the slider. Set to 0 to completely disable automatic rotation (users can still use arrows or swipe gestures)."
+msgstr "Anzeigezeit für jedes Event. Auf 0 setzen, um die automatische Rotation vollständig zu deaktivieren."
+
+msgid "Appearance Delay"
+msgstr "Erscheinungsverzögerung"
+
+msgid "Time delay before the banner initially appears on the screen (set to 0 for instant appearance)."
+msgstr "Zeitverzögerung, bevor das Banner auf dem Bildschirm erscheint (0 für sofort)."
+
+msgid "Scroll Trigger"
+msgstr "Scroll-Auslöser"
+
+msgid "Show the banner only after the user scrolls down a specific percentage of the page (set to 0 to disable scroll trigger)."
+msgstr "Banner erst anzeigen, wenn der Benutzer einen bestimmten Prozentsatz der Seite nach unten scrollt (0 zum Deaktivieren)."
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "All Events"
+msgstr "Alle Events"
+
+msgid "First N Events"
+msgstr "Erste N Events"
+
+msgid "Number of events (N):"
+msgstr "Anzahl der Events (N):"
+
+msgid "The live countdown will only be visible on the first N upcoming events in the rotation."
+msgstr "Der Live-Countdown wird nur bei den ersten N kommenden Events sichtbar sein."
+
+msgid "Display a dynamic, live countdown to increase booking urgency and conversions."
+msgstr "Zeigen Sie einen dynamischen Countdown an, um die Buchungsdringlichkeit zu erhöhen."
+
+msgid "No Eventin categories available."
+msgstr "Keine Eventin-Kategorien verfügbar."
+
+msgid "Include events without categories"
+msgstr "Events ohne Kategorien einschließen"
+
+msgid "Click categories to deselect and exclude them from being shown in the banner."
+msgstr "Klicken Sie auf Kategorien, um sie abzuwählen und vom Banner auszuschließen."
+
+msgid "No Eventin tags available."
+msgstr "Keine Eventin-Tags verfügbar."
+
+msgid "Include events without tags"
+msgstr "Events ohne Tags einschließen"
+
+msgid "Click tags to deselect and exclude them from being shown in the banner."
+msgstr "Klicken Sie auf Tags, um sie abzuwählen und vom Banner auszuschließen."
+
+msgid "No future events found matching current filters."
+msgstr "Keine zukünftigen Events gefunden."
+
+msgid "Select specific individual events to hide them manually from the banner rotation."
+msgstr "Wählen Sie spezifische Events aus, um sie manuell vor der Rotation zu verbergen."
+
+msgid "Badge Text"
+msgstr "Badge-Text"
+
+msgid "Text appearing in the small pulsing top pill (e.g., \"Bookings open!\")."
+msgstr "Text, der in der kleinen pulsierenden Pille oben erscheint."
+
+msgid "Label Text"
+msgstr "Label-Text"
+
+msgid "Main headline text appearing above the events slider (e.g., \"Choose your event and book your seat\")."
+msgstr "Hauptschlagzeile über dem Event-Slider."
+
+msgid "Primary Color"
+msgstr "Primärfarbe"
+
+msgid "Main brand color used for buttons, icons, and backgrounds."
+msgstr "Hauptmarkenfarbe für Buttons, Icons und Hintergründe."
+
+msgid "Secondary Color"
+msgstr "Sekundärfarbe"
+
+msgid "Secondary color used to blend the gradient background."
+msgstr "Sekundärfarbe zur Mischung des Hintergrund-Farbverlaufs."
+
+msgid "Enable Gradient Background"
+msgstr "Farbverlauf aktivieren"
+
+msgid "Apply a modern gradient mixing Primary and Secondary colors to the banner header."
+msgstr "Wenden Sie einen modernen Farbverlauf an, der Primär- und Sekundärfarben mischt."
+
+msgid "Template 1 (Lightbox) Settings"
+msgstr "Einstellungen Vorlage 1 (Lightbox)"
+
+msgid "Hide Cover Images"
+msgstr "Titelbilder ausblenden"
+
+msgid "Do not load or display featured images to save space."
+msgstr "Bilder nicht laden oder anzeigen, um Platz zu sparen."
+
+msgid "Disable on Mobile (< 768px)"
+msgstr "Auf Mobilgeräten deaktivieren"
+
+msgid "Hide the Lightbox completely on mobile devices."
+msgstr "Lightbox auf Mobilgeräten vollständig ausblenden."
+
+msgid "Show Navigation Arrows"
+msgstr "Navigationspfeile anzeigen"
+
+msgid "Display left and right arrow buttons to manually slide between events."
+msgstr "Pfeiltasten anzeigen, um manuell zwischen Events zu gleiten."
+
+msgid "Template 2 (Bottom Banner) Settings"
+msgstr "Einstellungen Vorlage 2"
+
+msgid "Banner Position"
+msgstr "Banner-Position"
+
+msgid "Bottom"
+msgstr "Unten"
+
+msgid "Top"
+msgstr "Oben"
+
+msgid "Anchor the sticky banner to the bottom or top of the viewport."
+msgstr "Verankern Sie das Sticky-Banner am unteren oder oberen Rand des Viewports."
+
+msgid "Hide the sticky banner completely on mobile devices."
+msgstr "Das Sticky-Banner auf Mobilgeräten komplett ausblenden."
+
+msgid "Template 1 (Lightbox Modal)"
+msgstr "Vorlage 1 (Lightbox Modal)"
+
+msgid "Select All"
+msgstr "Alle auswählen"
+
+msgid "Deselect All"
+msgstr "Alle abwählen"
+
+msgid "No pages found."
+msgstr "Keine Seiten gefunden."
+
+msgid "Home"
+msgstr "Startseite"
+
+msgid "Template 2 (Sticky Bottom/Top Banner)"
+msgstr "Vorlage 2 (Sticky Unten/Oben Banner)"
+
+msgid "A specific page can only be assigned to one template. Assigning a page to one layout will automatically remove it from the other."
+msgstr "Eine spezifische Seite kann nur einer Vorlage zugewiesen werden."
+
+msgid "Event Banner Settings (Sticky Banner)"
+msgstr "Event-Banner Einstellungen"
+
+msgid "Custom Text:"
+msgstr "Benutzerdefinierter Text:"
+
+msgid "Used on the Homepage, splitting the first line from the rest of the dropdown."
+msgstr "Wird auf der Startseite verwendet."
+
+msgid "Custom Button Text:"
+msgstr "Button-Text:"
+
+msgid "E.g. View event"
+msgstr "Z.B. Event ansehen"
+
+msgid "Custom Button Link:"
+msgstr "Button-Link:"
+
+msgid "Date Format"
+msgstr "Datumsformat"
+
+msgid "Inherit from WordPress Settings"
+msgstr "Von WordPress übernehmen"
+
+msgid "Choose how the event date should be displayed."
+msgstr "Wählen Sie das Datumsformat."
+
+msgid "Hide Event Time"
+msgstr "Event-Uhrzeit ausblenden"
+
+msgid "Do not display the start time of the event."
+msgstr "Startzeit des Events nicht anzeigen."
+

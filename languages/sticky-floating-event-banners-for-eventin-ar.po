@@ -1,0 +1,333 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sticky & Floating Event Banners 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+msgid "Starts in:"
+msgstr "يبدأ في:"
+
+msgid "Started / Over"
+msgstr "بدأ / انتهى"
+
+msgid "View event"
+msgstr "عرض الحدث"
+
+msgid "Close banner"
+msgstr "إغلاق البانر"
+
+msgid "Previous event"
+msgstr "الحدث السابق"
+
+msgid "Next event"
+msgstr "الحدث التالي"
+
+msgid "Find out more"
+msgstr "اكتشف المزيد"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Date: %s"
+msgstr "التاريخ: %s"
+
+msgid "Time: %s"
+msgstr "الوقت: %s"
+
+msgid "from %s"
+msgstr "من %s"
+
+msgid "Event date: %s"
+msgstr "تاريخ الحدث: %s"
+
+msgid "Event start time: %s"
+msgstr "وقت بدء الحدث: %s"
+
+msgid "Cover image for event: %s"
+msgstr "صورة الغلاف للحدث: %s"
+
+msgid "Expand to read all details of: %s"
+msgstr "توسيع لقراءة كافة تفاصيل: %s"
+
+msgid "Bookings Open"
+msgstr "الحجوزات مفتوحة"
+
+msgid "Choose your event and book your seat"
+msgstr "اختر الحدث الخاص بك واحجز مقعدك"
+
+msgid "<strong>Sticky & Floating Event Banners for Eventin</strong> requires the <em>Eventin</em> plugin to work correctly. Please activate Eventin to use the banner."
+msgstr "يتطلب <strong>Sticky & Floating Event Banners for Eventin</strong> المكون الإضافي <em>Eventin</em> ليعمل بشكل صحيح. يرجى تنشيط Eventin لاستخدام البانر."
+
+msgid "Sticky & Floating Event Banners for Eventin"
+msgstr "لافتات الأحداث الثابتة لـ Eventin"
+
+msgid "Event Banner Configuration"
+msgstr "تكوين بانر الحدث"
+
+msgid "Manage and configure the sticky and floating event banner experience for your users."
+msgstr "إدارة وتكوين تجربة بانر الأحداث للمستخدمين."
+
+msgid "Made any changes?"
+msgstr "هل أجريت تغييرات؟"
+
+msgid "Remember to save to apply them to the site."
+msgstr "تذكر الحفظ لتطبيقها على الموقع."
+
+msgid "Save Configuration"
+msgstr "حفظ التكوين"
+
+msgid "Banner Status"
+msgstr "حالة البانر"
+
+msgid "Display Frequency"
+msgstr "تردد العرض"
+
+msgid "Maximum Events"
+msgstr "الحد الأقصى للأحداث"
+
+msgid "Exclude URLs"
+msgstr "استبعاد الروابط"
+
+msgid "Interactivity"
+msgstr "التفاعل"
+
+msgid "Dynamic Countdown"
+msgstr "عد تنازلي ديناميكي"
+
+msgid "Event Categories"
+msgstr "فئات الأحداث"
+
+msgid "Event Tags"
+msgstr "علامات الأحداث"
+
+msgid "Exclude Events"
+msgstr "استبعاد الأحداث"
+
+msgid "UI & Layout Tweaks"
+msgstr "تعديلات واجهة المستخدم"
+
+msgid "Template Assignment (Pages)"
+msgstr "تعيين النموذج (الصفحات)"
+
+msgid "Banner active"
+msgstr "البانر نشط"
+
+msgid "Banner disabled"
+msgstr "البانر معطل"
+
+msgid "Use the switch to globally enable or disable the banner across your entire website."
+msgstr "استخدم المفتاح لتمكين أو تعطيل البانر بشكل عام عبر موقع الويب الخاص بك."
+
+msgid "Always visible"
+msgstr "مرئي دائما"
+
+msgid "Per session"
+msgstr "لكل جلسة"
+
+msgid "Every hour"
+msgstr "كل ساعة"
+
+msgid "On Exit Intent"
+msgstr "عند نية الخروج"
+
+msgid "Adjust the behavior after a user clicks the X to close the banner, or choose to trigger it exactly when they try to leave the site (Exit Intent)."
+msgstr "اضبط السلوك بعد أن ينقر المستخدم على X لإغلاق البانر، أو اختر تشغيله بالضبط عندما يحاولون مغادرة الموقع (نية الخروج)."
+
+msgid "Set the maximum number of upcoming events to display in the slider (choose between 1 and 12)."
+msgstr "قم بتعيين الحد الأقصى لعدد الأحداث القادمة التي سيتم عرضها في شريط التمرير (اختر بين 1 و 12)."
+
+msgid "E.g. /checkout"
+msgstr "مثال /checkout"
+
+msgid "Add URL"
+msgstr "إضافة رابط"
+
+msgid "Hide the banner completely on specific URL paths. Type the path and press Enter or click Add."
+msgstr "قم بإخفاء البانر بالكامل على مسارات روابط محددة. اكتب المسار واضغط على Enter."
+
+msgid "Rotation Delay"
+msgstr "تأخير الدوران"
+
+msgid "Display time for each event in the slider. Set to 0 to completely disable automatic rotation (users can still use arrows or swipe gestures)."
+msgstr "وقت العرض لكل حدث في شريط التمرير. اضبط على 0 لتعطيل الدوران التلقائي تمامًا."
+
+msgid "Appearance Delay"
+msgstr "تأخير الظهور"
+
+msgid "Time delay before the banner initially appears on the screen (set to 0 for instant appearance)."
+msgstr "التأخير الزمني قبل ظهور البانر في البداية على الشاشة (اضبط على 0 للظهور الفوري)."
+
+msgid "Scroll Trigger"
+msgstr "محفز التمرير"
+
+msgid "Show the banner only after the user scrolls down a specific percentage of the page (set to 0 to disable scroll trigger)."
+msgstr "أظهر البانر فقط بعد أن يقوم المستخدم بالتمرير لأسفل لنسبة مئوية معينة من الصفحة (0 للتعطيل)."
+
+msgid "Disabled"
+msgstr "معطل"
+
+msgid "All Events"
+msgstr "كل الأحداث"
+
+msgid "First N Events"
+msgstr "أول N أحداث"
+
+msgid "Number of events (N):"
+msgstr "عدد الأحداث (N):"
+
+msgid "The live countdown will only be visible on the first N upcoming events in the rotation."
+msgstr "سيكون العد التنازلي المباشر مرئيًا فقط في أول N أحداث قادمة."
+
+msgid "Display a dynamic, live countdown to increase booking urgency and conversions."
+msgstr "اعرض عدًا تنازليًا ديناميكيًا ومباشرًا لزيادة إلحاح الحجز والتحويلات."
+
+msgid "No Eventin categories available."
+msgstr "لا توجد فئات Eventin متاحة."
+
+msgid "Include events without categories"
+msgstr "تضمين الأحداث بدون فئات"
+
+msgid "Click categories to deselect and exclude them from being shown in the banner."
+msgstr "انقر فوق الفئات لإلغاء تحديدها واستبعادها من العرض في البانر."
+
+msgid "No Eventin tags available."
+msgstr "لا توجد علامات Eventin متاحة."
+
+msgid "Include events without tags"
+msgstr "تضمين الأحداث بدون علامات"
+
+msgid "Click tags to deselect and exclude them from being shown in the banner."
+msgstr "انقر فوق العلامات لإلغاء تحديدها واستبعادها من العرض في البانر."
+
+msgid "No future events found matching current filters."
+msgstr "لم يتم العثور على أحداث مستقبلية."
+
+msgid "Select specific individual events to hide them manually from the banner rotation."
+msgstr "حدد أحداثًا فردية محددة لإخفائها يدويًا من دوران البانر."
+
+msgid "Badge Text"
+msgstr "نص الشارة"
+
+msgid "Text appearing in the small pulsing top pill (e.g., \"Bookings open!\")."
+msgstr "يظهر النص في حبة الجزء العلوي النابض الصغيرة."
+
+msgid "Label Text"
+msgstr "نص التسمية"
+
+msgid "Main headline text appearing above the events slider (e.g., \"Choose your event and book your seat\")."
+msgstr "نص العنوان الرئيسي الذي يظهر أعلى شريط تمرير الأحداث."
+
+msgid "Primary Color"
+msgstr "اللون الأساسي"
+
+msgid "Main brand color used for buttons, icons, and backgrounds."
+msgstr "لون العلامة التجارية الرئيسي المستخدم للأزرار والرموز والخلفيات."
+
+msgid "Secondary Color"
+msgstr "اللون الثانوي"
+
+msgid "Secondary color used to blend the gradient background."
+msgstr "اللون الثانوي المستخدم لمزج الخلفية المتدرجة."
+
+msgid "Enable Gradient Background"
+msgstr "تمكين الخلفية المتدرجة"
+
+msgid "Apply a modern gradient mixing Primary and Secondary colors to the banner header."
+msgstr "قم بتطبيق تدرج حديث يمزج الألوان الأساسية والثانوية في رأس البانر."
+
+msgid "Template 1 (Lightbox) Settings"
+msgstr "إعدادات النموذج 1 (Lightbox)"
+
+msgid "Hide Cover Images"
+msgstr "إخفاء صور الغلاف"
+
+msgid "Do not load or display featured images to save space."
+msgstr "لا تقم بتحميل أو عرض الصور المميزة لتوفير المساحة."
+
+msgid "Disable on Mobile (< 768px)"
+msgstr "تعطيل على الجوال"
+
+msgid "Hide the Lightbox completely on mobile devices."
+msgstr "إخفاء Lightbox بالكامل على الأجهزة المحمولة."
+
+msgid "Show Navigation Arrows"
+msgstr "إظهار أسهم التنقل"
+
+msgid "Display left and right arrow buttons to manually slide between events."
+msgstr "اعرض أزرار الأسهم اليمنى واليسرى للتمرير يدويًا بين الأحداث."
+
+msgid "Template 2 (Bottom Banner) Settings"
+msgstr "إعدادات النموذج 2 (بانر)"
+
+msgid "Banner Position"
+msgstr "موضع البانر"
+
+msgid "Bottom"
+msgstr "أسفل"
+
+msgid "Top"
+msgstr "أعلى"
+
+msgid "Anchor the sticky banner to the bottom or top of the viewport."
+msgstr "قم بتثبيت البانر الثابت في أسفل أو أعلى منفذ العرض."
+
+msgid "Hide the sticky banner completely on mobile devices."
+msgstr "قم بإخفاء البانر الثابت تمامًا على الأجهزة المحمولة."
+
+msgid "Template 1 (Lightbox Modal)"
+msgstr "النموذج 1 (نموذج Lightbox)"
+
+msgid "Select All"
+msgstr "تحديد الكل"
+
+msgid "Deselect All"
+msgstr "إلغاء تحديد الكل"
+
+msgid "No pages found."
+msgstr "لم يتم العثور على صفحات."
+
+msgid "Home"
+msgstr "الرئيسية"
+
+msgid "Template 2 (Sticky Bottom/Top Banner)"
+msgstr "النموذج 2 (بانر ثابت أسفل/أعلى)"
+
+msgid "A specific page can only be assigned to one template. Assigning a page to one layout will automatically remove it from the other."
+msgstr "لا يمكن تعيين صفحة محددة إلا لنموذج واحد."
+
+msgid "Event Banner Settings (Sticky Banner)"
+msgstr "إعدادات بانر الحدث"
+
+msgid "Custom Text:"
+msgstr "نص مخصص:"
+
+msgid "Used on the Homepage, splitting the first line from the rest of the dropdown."
+msgstr "يستخدم في الصفحة الرئيسية."
+
+msgid "Custom Button Text:"
+msgstr "نص الزر المخصص:"
+
+msgid "E.g. View event"
+msgstr "مثال: عرض الحدث"
+
+msgid "Custom Button Link:"
+msgstr "رابط الزر المخصص:"
+
+msgid "Date Format"
+msgstr "تنسيق التاريخ"
+
+msgid "Inherit from WordPress Settings"
+msgstr "وراثة من إعدادات ووردبريس"
+
+msgid "Choose how the event date should be displayed."
+msgstr "اختر كيفية عرض تاريخ الحدث."
+
+msgid "Hide Event Time"
+msgstr "إخفاء وقت الحدث"
+
+msgid "Do not display the start time of the event."
+msgstr "لا تقم بعرض وقت بدء الحدث."
+
