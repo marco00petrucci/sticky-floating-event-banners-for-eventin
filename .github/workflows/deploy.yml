@@ -4,6 +4,9 @@ on:
     tags:
       - "*"
 
+permissions:
+  contents: write
+
 jobs:
   tag:
     name: New tag
@@ -11,14 +14,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: WordPress Plugin Deploy
+        id: deploy
         uses: 10up/action-wordpress-plugin-deploy@stable
+        with:
+          generate-zip: true
         env:
           SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
           SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
           SLUG: sticky-floating-event-banners-for-eventin
           ASSETS_DIR: .wordpress-org
-          GENERATE_ZIP: true
       - name: Upload Release Zip to GitHub
         uses: softprops/action-gh-release@v2
         with:
-          files: ${{ github.workspace }}/sticky-floating-event-banners-for-eventin.zip
+          files: ${{ steps.deploy.outputs.zip-path }}
